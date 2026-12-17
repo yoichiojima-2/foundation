@@ -11,3 +11,4 @@
 - two-sum
 - valid-palindrome
 - valid-parentheses
+- zero-one-matrix
